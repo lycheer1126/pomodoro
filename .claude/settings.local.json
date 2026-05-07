@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python -c \"import pomodoro; print\\('OK'\\)\")",
+      "Bash(python pomodoro.py)",
+      "Read(//c/Users/Lenovo/.claude/**)",
+      "Bash(git config *)",
+      "Bash(git ls-remote *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(echo \"__pycache__/\")",
+      "Bash(git rm *)"
+    ]
+  }
+}
